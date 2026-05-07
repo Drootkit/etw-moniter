@@ -1,0 +1,5 @@
+LIBRARY etw_consumer
+EXPORTS
+    EtwConsumerStart
+    EtwConsumerStop
+    EtwConsumerIsRunning
